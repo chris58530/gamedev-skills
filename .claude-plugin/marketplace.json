@@ -78,6 +78,78 @@
         "Capacitor"
       ],
       "license": "MIT"
+    },
+    {
+      "name": "gamedev-2d",
+      "displayName": "GameDev 2D（2D 表現層）",
+      "source": {
+        "source": "github",
+        "repo": "chris58530/gamedev-2d"
+      },
+      "description": "2D 美術與動畫規範：程序化精靈、八方向外框、逐格動畫節奏表、四層視差、2D 特效與地面陰影。專治「一堆色塊在滑動」。",
+      "category": "gamedev",
+      "tags": [
+        "表現層",
+        "2D",
+        "像素",
+        "sprite",
+        "動畫"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "gamedev-farming",
+      "displayName": "GameDev Farming（種田經營類型層）",
+      "source": {
+        "source": "github",
+        "repo": "chris58530/gamedev-farming"
+      },
+      "description": "種田與經營模擬：60 秒核心循環、作物策略差異、時間季節與天氣、經濟平衡、工具質變升級、村民好感度與存檔版本管理。",
+      "category": "gamedev",
+      "tags": [
+        "類型層",
+        "種田",
+        "經營",
+        "模擬",
+        "farming"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "gamedev-puzzle",
+      "displayName": "GameDev Puzzle（解謎類型層）",
+      "source": {
+        "source": "github",
+        "repo": "chris58530/gamedev-puzzle"
+      },
+      "description": "解謎遊戲：機制先於關卡、四關無文字教學法、鋸齒難度曲線、無限撤銷與四層漸進提示、程序生成的可解性驗證。",
+      "category": "gamedev",
+      "tags": [
+        "類型層",
+        "解謎",
+        "益智",
+        "puzzle",
+        "關卡設計"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "gamedev-horror",
+      "displayName": "GameDev Horror（恐怖類型層）",
+      "source": {
+        "source": "github",
+        "repo": "chris58530/gamedev-horror"
+      },
+      "description": "恐怖遊戲：恐懼曲線與疲乏控制、視野光照與電量、五層聲音設計、可學習的追逐者 AI、jump scare 紀律與安全性選項。",
+      "category": "gamedev",
+      "tags": [
+        "類型層",
+        "恐怖",
+        "驚悚",
+        "horror",
+        "氛圍"
+      ],
+      "license": "MIT"
     }
   ]
 }

@@ -10,28 +10,73 @@
     {
       "name": "gamedev-feel",
       "displayName": "GameDev Feel（遊戲感基礎層）",
-      "source": { "source": "github", "repo": "chris58530/gamedev-feel" },
+      "source": {
+        "source": "github",
+        "repo": "chris58530/gamedev-feel"
+      },
       "description": "遊戲手感、音效與回饋的通用規範層。含「先寫規格再實作」的兩階段流程與自我驗收機制，避免 AI 做半套。任何遊戲都建議先裝這個。",
       "category": "gamedev",
-      "tags": ["基礎層", "手感", "音效", "game-feel", "juice"],
+      "tags": [
+        "基礎層",
+        "手感",
+        "音效",
+        "game-feel",
+        "juice"
+      ],
       "license": "MIT"
     },
     {
       "name": "gamedev-3d",
       "displayName": "GameDev 3D（3D 表現層）",
-      "source": { "source": "github", "repo": "chris58530/gamedev-3d" },
+      "source": {
+        "source": "github",
+        "repo": "chris58530/gamedev-3d"
+      },
       "description": "3D 建模、渲染與質感規範。專治「角色變方塊人」與「畫面很廉價」。支援 Three.js 程序化與 Blender 精細兩條路線，開工前會先問你要哪一條。",
       "category": "gamedev",
-      "tags": ["表現層", "3D", "Three.js", "Blender", "建模"],
+      "tags": [
+        "表現層",
+        "3D",
+        "Three.js",
+        "Blender",
+        "建模"
+      ],
       "license": "MIT"
     },
     {
       "name": "gamedev-shooter",
       "displayName": "GameDev Shooter（槍戰類型層）",
-      "source": { "source": "github", "repo": "chris58530/gamedev-shooter" },
+      "source": {
+        "source": "github",
+        "repo": "chris58530/gamedev-shooter"
+      },
       "description": "射擊遊戲的武器手感、彈道與命中判定、後座力與擴散、敵人 AI 原型、波次難度與射擊專屬 HUD 規範。",
       "category": "gamedev",
-      "tags": ["類型層", "射擊", "FPS", "shooter", "殭屍"],
+      "tags": [
+        "類型層",
+        "射擊",
+        "FPS",
+        "shooter",
+        "殭屍"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "gamedev-mobile",
+      "displayName": "GameDev Mobile（手機操作層）",
+      "source": {
+        "source": "github",
+        "repo": "chris58530/gamedev-mobile"
+      },
+      "description": "手機與觸控裝置的操作規範：浮動虛擬搖桿、多點觸控、觸覺回饋三層降級（Capacitor → navigator.vibrate → 靜默）、安全區與方向處理、依裝置分級的效能預算。",
+      "category": "gamedev",
+      "tags": [
+        "適配層",
+        "手機",
+        "觸控",
+        "haptics",
+        "Capacitor"
+      ],
       "license": "MIT"
     }
   ]
